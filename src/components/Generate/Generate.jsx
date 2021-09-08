@@ -1,4 +1,3 @@
-import '../MyCoverLetters/MyCoverLetters.css'
 import { useSelector } from 'react-redux';
 import React from 'react';
 import { makeStyles } from '@material-ui/core/styles';
@@ -38,12 +37,16 @@ function Generate() {
     return (
         <div>
             <div id="mycoverletter-container">
-                <h1 id = "mycoverletter-heading"> {userstore.first_name}'s Cover Letters! </h1>
+                <h1 id = "mycoverletter-heading"> Generate Cover Letters </h1>
+            </div>
+
+            <div>
+              <h2 className="center">Add to Queue</h2>
             </div>
 
             <div id = "paper-id" className={paperclasses.root}>
                 <Paper elevation={3}>  
-                    <h3 className="center">Template Name</h3>
+                    <h3 className="center">Table HERE with Orgs and Job Titles</h3>
                 </Paper> 
             </div>
 
